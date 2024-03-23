@@ -1,3 +1,4 @@
+<pre>
 //The script bellow should go to your build.txt.
 //Necessary to make the mod loader know those mods are necessary.
 modReferences = MrPlagueRaces
@@ -30,3 +31,4 @@ modReferences = MrPlagueRaces
                 }
             }
         }
+</pre>
